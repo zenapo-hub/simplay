@@ -1,0 +1,12 @@
+basic-pitch==0.4.0
+fastapi>=0.115,<1
+librosa==0.11.0
+mir-eval==0.8.2
+numpy==1.26.4
+pretty-midi==0.2.11.post0
+python-multipart>=0.0.20,<1
+soundfile>=0.12,<1
+torch==2.9.1
+torchaudio==2.9.1
+torchcrepe==0.0.24
+uvicorn[standard]>=0.34,<1

@@ -1,0 +1,29 @@
+{
+  "generation": {
+    "train": 96,
+    "dev": 16,
+    "test": 16,
+    "takes": 2,
+    "seed": 2601
+  },
+  "training": {
+    "seed": 2701,
+    "epochs": 12,
+    "patience": 5,
+    "learning_rate": 0.0005,
+    "hidden": 64,
+    "batch_size": 8,
+    "threads": 2,
+    "acceptance": {
+      "ordered_note_accuracy": 0.85,
+      "onset_f1": 0.85,
+      "voiced_frame_accuracy": 0.85,
+      "repeated_recall": 0.9,
+      "minimum_real_singers": 2,
+      "minimum_real_melodies": 4,
+      "exact_note_accuracy": 0.85
+    },
+    "initial_checkpoint": "/work/registry/runs/a005e3cd1b059829/candidate.pt",
+    "initial_checkpoint_sha256": "58506e01cc83e124347211f4f76d652166d9129b3ec9340e01d8e07cc2b59757"
+  }
+}

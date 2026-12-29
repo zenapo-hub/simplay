@@ -1,0 +1,20 @@
+[
+  {"id":"step_up","name":"Step Up","notes":[60,62,64,65,67],"durations":[1,1,1,1,2],"category":"stepwise","description":"Ascending neighboring scale tones"},
+  {"id":"step_down","name":"Step Down","notes":[67,65,64,62,60],"durations":[1,1,1,1,2],"category":"stepwise","description":"Descending neighboring scale tones"},
+  {"id":"triad_leap","name":"Triad Leap","notes":[60,64,67,72],"durations":[1,1,1,2],"category":"jumps","description":"Stacked thirds ending one octave up"},
+  {"id":"repeated_three","name":"Repeated Three","notes":[60,60,60,62,64],"durations":[1,1,1,1,2],"category":"repeated","description":"Three repeated attacks before ascending"},
+  {"id":"sustained_pair","name":"Sustained Pair","notes":[60,67],"durations":[3,3],"category":"sustained","description":"Two long sustained notes"},
+  {"id":"turnaround","name":"Turnaround","notes":[60,62,64,62,60,62,64],"durations":[1,1,1,1,1,1,2],"category":"direction","description":"Repeated changes in melodic direction"},
+  {"id":"quick_steps","name":"Quick Steps","notes":[60,62,64,65,67,69],"durations":[0.5,0.5,0.5,0.5,0.5,1],"category":"fast","description":"Short ascending notes"},
+  {"id":"mixed_rhythm","name":"Mixed Rhythm","notes":[60,62,64,67,65],"durations":[1,0.5,0.5,2,1],"category":"duration","description":"A mix of short and sustained notes"},
+  {"id":"octave_jump","name":"Octave Jump","notes":[60,67,72,64],"durations":[1,1,2,2],"category":"jumps","description":"Contains a prominent octave target"},
+  {"id":"return_home","name":"Return Home","notes":[60,64,67,60,65,60],"durations":[1,1,1,1,1,2],"category":"returning","description":"Returns to the same pitch after other notes"},
+  {"id":"minor_arch","name":"Minor Arch","notes":[60,63,67,63,60],"durations":[1,1,2,1,2],"category":"jumps","description":"Minor-color rise and fall"},
+  {"id":"small_zigzag","name":"Small Zigzag","notes":[64,62,65,64,67],"durations":[1,1,1,1,2],"category":"direction","description":"Alternating small upward and downward motion"},
+  {"id":"repeated_return","name":"Repeated Return","notes":[60,60,64,60,60],"durations":[1,1,2,1,1],"category":"repeated","description":"Repeated pitches on both sides of a leap"},
+  {"id":"wide_answer","name":"Wide Answer","notes":[60,69,65,72],"durations":[1,1,1,2],"category":"jumps","description":"Wide intervals with changing direction"},
+  {"id":"held_center","name":"Held Center","notes":[60,62,64,62,60],"durations":[0.75,0.75,2.5,0.75,1.5],"category":"duration","description":"Long center note surrounded by short steps"},
+  {"id":"four_repeats","name":"Four Repeats","notes":[65,65,65,65],"durations":[0.75,0.75,0.75,1.5],"category":"repeated","description":"Pure repeated-note segmentation test"},
+  {"id":"quick_jumps","name":"Quick Jumps","notes":[60,67,62,69,64,72],"durations":[0.5,0.5,0.5,0.5,0.5,1],"category":"fast","description":"Rapid alternating leaps for natural fast-phrase evaluation"},
+  {"id":"quick_repeats","name":"Quick Repeats","notes":[60,60,62,62,64,64],"durations":[0.5,0.5,0.5,0.5,0.5,1],"category":"fast","description":"Rapid repeated attacks and short stepwise changes"}
+]

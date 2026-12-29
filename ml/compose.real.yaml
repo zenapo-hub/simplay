@@ -1,0 +1,21 @@
+# Apply after compose.yaml. Uses an isolated, release-blocked research registry.
+services:
+  trainer:
+    command: [watch, --config, /ml/configs/real-hum.json, --work, /work/real-hum, --manifest, /work/real-hum/dataset/manifest.json, --poll-seconds, '60']
+  comparison:
+    image: simplay-standalone-ml:local
+    container_name: simplay-real-hum-comparison
+    restart: on-failure:3
+    network_mode: none
+    cpus: 1
+    mem_limit: 2g
+    environment:
+      PYTHONPATH: /ml
+      OMP_NUM_THREADS: 1
+      OPENBLAS_NUM_THREADS: 1
+    volumes:
+      - .:/ml:ro
+      - ../data/standalone-ml:/work
+    entrypoint: [python, /ml/tests/compare_real_models.py]
+    depends_on:
+      - trainer

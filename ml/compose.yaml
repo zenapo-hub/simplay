@@ -1,0 +1,18 @@
+services:
+  trainer:
+    build: .
+    image: simplay-standalone-ml:local
+    container_name: simplay-standalone-trainer
+    restart: unless-stopped
+    network_mode: none
+    cpus: 2
+    mem_limit: 3g
+    environment:
+      OMP_NUM_THREADS: 2
+      OPENBLAS_NUM_THREADS: 2
+    volumes:
+      - ./simplay_ml:/ml/simplay_ml:ro
+      - ./configs:/ml/configs:ro
+      - ../data:/project-data:ro
+      - ../data/standalone-ml:/work
+    command: [watch, --config, /ml/configs/bootstrap.json, --work, /work, --project-data, /project-data, --poll-seconds, '60']

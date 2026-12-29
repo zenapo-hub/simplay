@@ -1,0 +1,5 @@
+Salamander Grand Piano — Alexander Holm. Yamaha C5 recordings.
+Licensed CC BY 3.0: https://creativecommons.org/licenses/by/3.0/
+Source/distribution: https://github.com/Tonejs/audio/tree/master/salamander
+MP3 files distributed unchanged. Playback repitches nearest sampled notes and applies note-release fades.
+No endorsement by the author is implied.

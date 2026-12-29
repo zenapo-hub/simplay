@@ -1,0 +1,27 @@
+{
+  "generation": {
+    "train": 96,
+    "dev": 16,
+    "test": 16,
+    "takes": 2,
+    "seed": 2601
+  },
+  "training": {
+    "seed": 2601,
+    "epochs": 24,
+    "patience": 7,
+    "learning_rate": 0.001,
+    "hidden": 64,
+    "batch_size": 8,
+    "threads": 2,
+    "acceptance": {
+      "ordered_note_accuracy": 0.85,
+      "onset_f1": 0.85,
+      "voiced_frame_accuracy": 0.85,
+      "repeated_recall": 0.9,
+      "minimum_real_singers": 2,
+      "minimum_real_melodies": 4,
+      "exact_note_accuracy": 0.85
+    }
+  }
+}

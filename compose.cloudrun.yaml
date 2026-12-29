@@ -1,0 +1,45 @@
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile.cloudrun
+    ports:
+      - "8000:8000"
+    environment:
+      GOOGLE_CLOUD_PROJECT: simplay-staging
+      SIMPLAY_RECORDINGS_BUCKET: simplay-staging-recordings
+      PYIN_SAMPLE_RATE: "22050"
+      PYIN_FRAME_LENGTH: "2048"
+      PYIN_HOP_LENGTH: "256"
+      PYIN_FMIN_HZ: "65.4"
+      PYIN_FMAX_HZ: "1046.5"
+      PYIN_VOICED_PROBABILITY: "0.60"
+      PYIN_MEDIAN_FILTER_FRAMES: "5"
+      PYIN_PITCH_TOLERANCE: "0.6"
+      PYIN_STABLE_PITCH_SECONDS: "0.08"
+      PYIN_MAX_UNVOICED_GAP_SECONDS: "0.06"
+      PYIN_MIN_NOTE_SECONDS: "0.165"
+      PYIN_MERGE_GAP_SECONDS: "0.12"
+      PYIN_REPEATED_ONSET_THRESHOLD: "0.35"
+      PYIN_REPEATED_MIN_INTERVAL_SECONDS: "0.18"
+      PYIN_REPEATED_RMS_DIP_RATIO: "0.75"
+      PYIN_REPEATED_ENERGY_LOOKBACK_SECONDS: "0.08"
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile.cloudrun
+      args:
+        NEXT_PUBLIC_API_URL: /api
+        NEXT_PUBLIC_FIREBASE_PROJECT_ID: simplay-staging
+        NEXT_PUBLIC_FIREBASE_APP_ID: "1:1030412752041:web:29bde1584d0e18838605b8"
+        NEXT_PUBLIC_FIREBASE_API_KEY: ${SIMPLAY_FIREBASE_WEB_API_KEY:?Set the Firebase web app API key before building}
+    ports:
+      - "3000:3000"
+    environment:
+      PORT: "3000"
+      INTERNAL_API_URL: http://localhost:8000
+    x-google-cloudrun:
+      ingress-container: true
+    depends_on:
+      - backend

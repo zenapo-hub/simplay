@@ -1,0 +1,1001 @@
+[
+  {
+    "frequency_hz": 127.179,
+    "midi": 47.512,
+    "onset_strength": 0.0736,
+    "rms": 0.02829,
+    "time_seconds": 3.29,
+    "voiced": true,
+    "voiced_probability": 0.5582
+  },
+  {
+    "frequency_hz": 126.064,
+    "midi": 47.36,
+    "onset_strength": 0.0883,
+    "rms": 0.02473,
+    "time_seconds": 3.3,
+    "voiced": true,
+    "voiced_probability": 0.8761
+  },
+  {
+    "frequency_hz": 125.119,
+    "midi": 47.23,
+    "onset_strength": 0.1035,
+    "rms": 0.0231,
+    "time_seconds": 3.31,
+    "voiced": true,
+    "voiced_probability": 0.8761
+  },
+  {
+    "frequency_hz": 127.263,
+    "midi": 47.524,
+    "onset_strength": 0.1204,
+    "rms": 0.02364,
+    "time_seconds": 3.32,
+    "voiced": true,
+    "voiced_probability": 0.7182
+  },
+  {
+    "frequency_hz": 133.046,
+    "midi": 48.293,
+    "onset_strength": 0.1418,
+    "rms": 0.0276,
+    "time_seconds": 3.33,
+    "voiced": true,
+    "voiced_probability": 0.565
+  },
+  {
+    "frequency_hz": 137.568,
+    "midi": 48.872,
+    "onset_strength": 0.1472,
+    "rms": 0.03399,
+    "time_seconds": 3.34,
+    "voiced": true,
+    "voiced_probability": 0.565
+  },
+  {
+    "frequency_hz": 146.134,
+    "midi": 49.917,
+    "onset_strength": 0.1521,
+    "rms": 0.0419,
+    "time_seconds": 3.35,
+    "voiced": true,
+    "voiced_probability": 0.6874
+  },
+  {
+    "frequency_hz": 148.763,
+    "midi": 50.226,
+    "onset_strength": 0.297,
+    "rms": 0.04641,
+    "time_seconds": 3.36,
+    "voiced": true,
+    "voiced_probability": 0.8506
+  },
+  {
+    "frequency_hz": 150.217,
+    "midi": 50.395,
+    "onset_strength": 0.6041,
+    "rms": 0.0501,
+    "time_seconds": 3.37,
+    "voiced": true,
+    "voiced_probability": 0.8919
+  },
+  {
+    "frequency_hz": 153.004,
+    "midi": 50.713,
+    "onset_strength": 0.7396,
+    "rms": 0.0531,
+    "time_seconds": 3.38,
+    "voiced": true,
+    "voiced_probability": 0.8919
+  },
+  {
+    "frequency_hz": 151.537,
+    "midi": 50.546,
+    "onset_strength": 0.7661,
+    "rms": 0.05448,
+    "time_seconds": 3.39,
+    "voiced": true,
+    "voiced_probability": 0.8947
+  },
+  {
+    "frequency_hz": 151.216,
+    "midi": 50.509,
+    "onset_strength": 0.67,
+    "rms": 0.05065,
+    "time_seconds": 3.4,
+    "voiced": true,
+    "voiced_probability": 0.8914
+  },
+  {
+    "frequency_hz": 150.862,
+    "midi": 50.469,
+    "onset_strength": 0.5152,
+    "rms": 0.04588,
+    "time_seconds": 3.41,
+    "voiced": true,
+    "voiced_probability": 0.8914
+  },
+  {
+    "frequency_hz": 148.123,
+    "midi": 50.152,
+    "onset_strength": 0.3608,
+    "rms": 0.03883,
+    "time_seconds": 3.42,
+    "voiced": true,
+    "voiced_probability": 0.7915
+  },
+  {
+    "frequency_hz": 141.867,
+    "midi": 49.404,
+    "onset_strength": 0.2357,
+    "rms": 0.03351,
+    "time_seconds": 3.43,
+    "voiced": true,
+    "voiced_probability": 0.7691
+  },
+  {
+    "frequency_hz": 139.292,
+    "midi": 49.087,
+    "onset_strength": 0.1453,
+    "rms": 0.02718,
+    "time_seconds": 3.44,
+    "voiced": true,
+    "voiced_probability": 0.7691
+  },
+  {
+    "frequency_hz": 136.181,
+    "midi": 48.696,
+    "onset_strength": 0.0824,
+    "rms": 0.02078,
+    "time_seconds": 3.45,
+    "voiced": true,
+    "voiced_probability": 0.8336
+  },
+  {
+    "frequency_hz": 132.775,
+    "midi": 48.258,
+    "onset_strength": 0.0651,
+    "rms": 0.01592,
+    "time_seconds": 3.46,
+    "voiced": true,
+    "voiced_probability": 0.8391
+  },
+  {
+    "frequency_hz": 131.718,
+    "midi": 48.119,
+    "onset_strength": 0.0783,
+    "rms": 0.01582,
+    "time_seconds": 3.47,
+    "voiced": true,
+    "voiced_probability": 0.8548
+  },
+  {
+    "frequency_hz": 127.823,
+    "midi": 47.6,
+    "onset_strength": 0.0873,
+    "rms": 0.0157,
+    "time_seconds": 3.48,
+    "voiced": true,
+    "voiced_probability": 0.8548
+  },
+  {
+    "frequency_hz": 126.221,
+    "midi": 47.381,
+    "onset_strength": 0.0776,
+    "rms": 0.01632,
+    "time_seconds": 3.49,
+    "voiced": true,
+    "voiced_probability": 0.8835
+  },
+  {
+    "frequency_hz": 127.537,
+    "midi": 47.561,
+    "onset_strength": 0.0722,
+    "rms": 0.01737,
+    "time_seconds": 3.5,
+    "voiced": true,
+    "voiced_probability": 0.8835
+  },
+  {
+    "frequency_hz": 126.965,
+    "midi": 47.483,
+    "onset_strength": 0.0657,
+    "rms": 0.01863,
+    "time_seconds": 3.51,
+    "voiced": true,
+    "voiced_probability": 0.8728
+  },
+  {
+    "frequency_hz": 128.359,
+    "midi": 47.672,
+    "onset_strength": 0.0586,
+    "rms": 0.02088,
+    "time_seconds": 3.52,
+    "voiced": true,
+    "voiced_probability": 0.8728
+  },
+  {
+    "frequency_hz": 128.781,
+    "midi": 47.729,
+    "onset_strength": 0.0713,
+    "rms": 0.02487,
+    "time_seconds": 3.53,
+    "voiced": true,
+    "voiced_probability": 0.8728
+  },
+  {
+    "frequency_hz": 131.051,
+    "midi": 48.032,
+    "onset_strength": 0.0712,
+    "rms": 0.0301,
+    "time_seconds": 3.54,
+    "voiced": true,
+    "voiced_probability": 0.873
+  },
+  {
+    "frequency_hz": 131.175,
+    "midi": 48.048,
+    "onset_strength": 0.08,
+    "rms": 0.03304,
+    "time_seconds": 3.55,
+    "voiced": true,
+    "voiced_probability": 0.9086
+  },
+  {
+    "frequency_hz": 130.457,
+    "midi": 47.953,
+    "onset_strength": 0.1755,
+    "rms": 0.03701,
+    "time_seconds": 3.56,
+    "voiced": true,
+    "voiced_probability": 0.9201
+  },
+  {
+    "frequency_hz": 133.072,
+    "midi": 48.296,
+    "onset_strength": 0.4196,
+    "rms": 0.04158,
+    "time_seconds": 3.57,
+    "voiced": true,
+    "voiced_probability": 0.9273
+  },
+  {
+    "frequency_hz": 134.264,
+    "midi": 48.451,
+    "onset_strength": 0.5902,
+    "rms": 0.04264,
+    "time_seconds": 3.58,
+    "voiced": true,
+    "voiced_probability": 0.9273
+  },
+  {
+    "frequency_hz": 135.927,
+    "midi": 48.664,
+    "onset_strength": 0.5741,
+    "rms": 0.04117,
+    "time_seconds": 3.59,
+    "voiced": true,
+    "voiced_probability": 0.9091
+  },
+  {
+    "frequency_hz": 136.259,
+    "midi": 48.706,
+    "onset_strength": 0.4637,
+    "rms": 0.03916,
+    "time_seconds": 3.6,
+    "voiced": true,
+    "voiced_probability": 0.9063
+  },
+  {
+    "frequency_hz": 135.596,
+    "midi": 48.622,
+    "onset_strength": 0.3576,
+    "rms": 0.03482,
+    "time_seconds": 3.61,
+    "voiced": true,
+    "voiced_probability": 0.8923
+  },
+  {
+    "frequency_hz": 135.823,
+    "midi": 48.651,
+    "onset_strength": 0.2726,
+    "rms": 0.031,
+    "time_seconds": 3.62,
+    "voiced": true,
+    "voiced_probability": 0.8793
+  },
+  {
+    "frequency_hz": 136.183,
+    "midi": 48.697,
+    "onset_strength": 0.2038,
+    "rms": 0.02765,
+    "time_seconds": 3.63,
+    "voiced": true,
+    "voiced_probability": 0.8731
+  },
+  {
+    "frequency_hz": 135.292,
+    "midi": 48.583,
+    "onset_strength": 0.1447,
+    "rms": 0.02162,
+    "time_seconds": 3.64,
+    "voiced": true,
+    "voiced_probability": 0.873
+  },
+  {
+    "frequency_hz": 133.416,
+    "midi": 48.341,
+    "onset_strength": 0.1034,
+    "rms": 0.02195,
+    "time_seconds": 3.65,
+    "voiced": true,
+    "voiced_probability": 0.8539
+  },
+  {
+    "frequency_hz": 130.118,
+    "midi": 47.908,
+    "onset_strength": 0.0811,
+    "rms": 0.02386,
+    "time_seconds": 3.66,
+    "voiced": true,
+    "voiced_probability": 0.8135
+  },
+  {
+    "frequency_hz": 126.095,
+    "midi": 47.364,
+    "onset_strength": 0.0745,
+    "rms": 0.02537,
+    "time_seconds": 3.67,
+    "voiced": true,
+    "voiced_probability": 0.7149
+  },
+  {
+    "frequency_hz": 123.745,
+    "midi": 47.038,
+    "onset_strength": 0.0791,
+    "rms": 0.02759,
+    "time_seconds": 3.68,
+    "voiced": true,
+    "voiced_probability": 0.6616
+  },
+  {
+    "frequency_hz": 119.212,
+    "midi": 46.392,
+    "onset_strength": 0.0731,
+    "rms": 0.02781,
+    "time_seconds": 3.69,
+    "voiced": true,
+    "voiced_probability": 0.7149
+  },
+  {
+    "frequency_hz": 117.448,
+    "midi": 46.134,
+    "onset_strength": 0.0742,
+    "rms": 0.02808,
+    "time_seconds": 3.7,
+    "voiced": true,
+    "voiced_probability": 0.784
+  },
+  {
+    "frequency_hz": 113.722,
+    "midi": 45.576,
+    "onset_strength": 0.0742,
+    "rms": 0.02965,
+    "time_seconds": 3.71,
+    "voiced": true,
+    "voiced_probability": 0.784
+  },
+  {
+    "frequency_hz": 111.344,
+    "midi": 45.21,
+    "onset_strength": 0.0618,
+    "rms": 0.03073,
+    "time_seconds": 3.72,
+    "voiced": true,
+    "voiced_probability": 0.784
+  },
+  {
+    "frequency_hz": 108.301,
+    "midi": 44.73,
+    "onset_strength": 0.0603,
+    "rms": 0.03168,
+    "time_seconds": 3.73,
+    "voiced": true,
+    "voiced_probability": 0.8649
+  },
+  {
+    "frequency_hz": 108.154,
+    "midi": 44.707,
+    "onset_strength": 0.0709,
+    "rms": 0.03166,
+    "time_seconds": 3.74,
+    "voiced": true,
+    "voiced_probability": 0.8649
+  },
+  {
+    "frequency_hz": 107.553,
+    "midi": 44.611,
+    "onset_strength": 0.0833,
+    "rms": 0.0329,
+    "time_seconds": 3.75,
+    "voiced": true,
+    "voiced_probability": 0.8584
+  },
+  {
+    "frequency_hz": 107.549,
+    "midi": 44.61,
+    "onset_strength": 0.0769,
+    "rms": 0.0337,
+    "time_seconds": 3.76,
+    "voiced": true,
+    "voiced_probability": 0.8356
+  },
+  {
+    "frequency_hz": 108.794,
+    "midi": 44.809,
+    "onset_strength": 0.0715,
+    "rms": 0.03286,
+    "time_seconds": 3.77,
+    "voiced": true,
+    "voiced_probability": 0.8356
+  },
+  {
+    "frequency_hz": 111.995,
+    "midi": 45.311,
+    "onset_strength": 0.0679,
+    "rms": 0.03403,
+    "time_seconds": 3.78,
+    "voiced": true,
+    "voiced_probability": 0.8174
+  },
+  {
+    "frequency_hz": 116.648,
+    "midi": 46.016,
+    "onset_strength": 0.0719,
+    "rms": 0.03641,
+    "time_seconds": 3.79,
+    "voiced": true,
+    "voiced_probability": 0.8174
+  },
+  {
+    "frequency_hz": 118.175,
+    "midi": 46.241,
+    "onset_strength": 0.1328,
+    "rms": 0.03851,
+    "time_seconds": 3.8,
+    "voiced": true,
+    "voiced_probability": 0.8489
+  },
+  {
+    "frequency_hz": 120.025,
+    "midi": 46.51,
+    "onset_strength": 0.3639,
+    "rms": 0.04189,
+    "time_seconds": 3.81,
+    "voiced": true,
+    "voiced_probability": 0.8944
+  },
+  {
+    "frequency_hz": 121.147,
+    "midi": 46.671,
+    "onset_strength": 0.5765,
+    "rms": 0.047,
+    "time_seconds": 3.82,
+    "voiced": true,
+    "voiced_probability": 0.9273
+  },
+  {
+    "frequency_hz": 122.018,
+    "midi": 46.795,
+    "onset_strength": 0.6414,
+    "rms": 0.05399,
+    "time_seconds": 3.83,
+    "voiced": true,
+    "voiced_probability": 0.9375
+  },
+  {
+    "frequency_hz": 123.375,
+    "midi": 46.987,
+    "onset_strength": 0.6199,
+    "rms": 0.05906,
+    "time_seconds": 3.84,
+    "voiced": true,
+    "voiced_probability": 0.9375
+  },
+  {
+    "frequency_hz": 123.224,
+    "midi": 46.965,
+    "onset_strength": 0.5423,
+    "rms": 0.06364,
+    "time_seconds": 3.85,
+    "voiced": true,
+    "voiced_probability": 0.9342
+  },
+  {
+    "frequency_hz": 121.409,
+    "midi": 46.708,
+    "onset_strength": 0.4391,
+    "rms": 0.06608,
+    "time_seconds": 3.86,
+    "voiced": true,
+    "voiced_probability": 0.9165
+  },
+  {
+    "frequency_hz": 122.186,
+    "midi": 46.819,
+    "onset_strength": 0.3361,
+    "rms": 0.06731,
+    "time_seconds": 3.87,
+    "voiced": true,
+    "voiced_probability": 0.8945
+  },
+  {
+    "frequency_hz": 122.958,
+    "midi": 46.928,
+    "onset_strength": 0.2568,
+    "rms": 0.06583,
+    "time_seconds": 3.88,
+    "voiced": true,
+    "voiced_probability": 0.8945
+  },
+  {
+    "frequency_hz": 121.411,
+    "midi": 46.709,
+    "onset_strength": 0.1868,
+    "rms": 0.0614,
+    "time_seconds": 3.89,
+    "voiced": true,
+    "voiced_probability": 0.9064
+  },
+  {
+    "frequency_hz": 123.667,
+    "midi": 47.027,
+    "onset_strength": 0.1492,
+    "rms": 0.05447,
+    "time_seconds": 3.9,
+    "voiced": true,
+    "voiced_probability": 0.9226
+  },
+  {
+    "frequency_hz": 121.332,
+    "midi": 46.698,
+    "onset_strength": 0.1286,
+    "rms": 0.04943,
+    "time_seconds": 3.91,
+    "voiced": true,
+    "voiced_probability": 0.9274
+  },
+  {
+    "frequency_hz": 121.085,
+    "midi": 46.662,
+    "onset_strength": 0.1113,
+    "rms": 0.04637,
+    "time_seconds": 3.92,
+    "voiced": true,
+    "voiced_probability": 0.9226
+  },
+  {
+    "frequency_hz": 120.609,
+    "midi": 46.594,
+    "onset_strength": 0.0993,
+    "rms": 0.04297,
+    "time_seconds": 3.93,
+    "voiced": true,
+    "voiced_probability": 0.9344
+  },
+  {
+    "frequency_hz": 123.696,
+    "midi": 47.032,
+    "onset_strength": 0.1065,
+    "rms": 0.04385,
+    "time_seconds": 3.94,
+    "voiced": true,
+    "voiced_probability": 0.9355
+  },
+  {
+    "frequency_hz": 121.688,
+    "midi": 46.748,
+    "onset_strength": 0.1064,
+    "rms": 0.04579,
+    "time_seconds": 3.95,
+    "voiced": true,
+    "voiced_probability": 0.9355
+  },
+  {
+    "frequency_hz": 122.707,
+    "midi": 46.893,
+    "onset_strength": 0.0982,
+    "rms": 0.04655,
+    "time_seconds": 3.96,
+    "voiced": true,
+    "voiced_probability": 0.9342
+  },
+  {
+    "frequency_hz": 125.067,
+    "midi": 47.222,
+    "onset_strength": 0.0797,
+    "rms": 0.04565,
+    "time_seconds": 3.97,
+    "voiced": true,
+    "voiced_probability": 0.9328
+  },
+  {
+    "frequency_hz": 124.831,
+    "midi": 47.19,
+    "onset_strength": 0.0676,
+    "rms": 0.04503,
+    "time_seconds": 3.98,
+    "voiced": true,
+    "voiced_probability": 0.9328
+  },
+  {
+    "frequency_hz": 123.551,
+    "midi": 47.011,
+    "onset_strength": 0.0673,
+    "rms": 0.04279,
+    "time_seconds": 3.99,
+    "voiced": true,
+    "voiced_probability": 0.9242
+  },
+  {
+    "frequency_hz": 125.732,
+    "midi": 47.314,
+    "onset_strength": 0.0815,
+    "rms": 0.04038,
+    "time_seconds": 4.0,
+    "voiced": true,
+    "voiced_probability": 0.8717
+  },
+  {
+    "frequency_hz": 128.06,
+    "midi": 47.632,
+    "onset_strength": 0.0887,
+    "rms": 0.03867,
+    "time_seconds": 4.01,
+    "voiced": true,
+    "voiced_probability": 0.8717
+  },
+  {
+    "frequency_hz": 131.728,
+    "midi": 48.121,
+    "onset_strength": 0.1202,
+    "rms": 0.03407,
+    "time_seconds": 4.02,
+    "voiced": true,
+    "voiced_probability": 0.9215
+  },
+  {
+    "frequency_hz": 130.874,
+    "midi": 48.008,
+    "onset_strength": 0.1527,
+    "rms": 0.03215,
+    "time_seconds": 4.03,
+    "voiced": true,
+    "voiced_probability": 0.9215
+  },
+  {
+    "frequency_hz": 131.347,
+    "midi": 48.071,
+    "onset_strength": 0.1742,
+    "rms": 0.03059,
+    "time_seconds": 4.04,
+    "voiced": true,
+    "voiced_probability": 0.9041
+  },
+  {
+    "frequency_hz": 130.028,
+    "midi": 47.896,
+    "onset_strength": 0.1722,
+    "rms": 0.02901,
+    "time_seconds": 4.05,
+    "voiced": true,
+    "voiced_probability": 0.8228
+  },
+  {
+    "frequency_hz": 125.633,
+    "midi": 47.301,
+    "onset_strength": 0.1538,
+    "rms": 0.02615,
+    "time_seconds": 4.06,
+    "voiced": true,
+    "voiced_probability": 0.8228
+  },
+  {
+    "frequency_hz": 121.673,
+    "midi": 46.746,
+    "onset_strength": 0.1112,
+    "rms": 0.02387,
+    "time_seconds": 4.07,
+    "voiced": true,
+    "voiced_probability": 0.8228
+  },
+  {
+    "frequency_hz": 120.645,
+    "midi": 46.599,
+    "onset_strength": 0.0612,
+    "rms": 0.0222,
+    "time_seconds": 4.08,
+    "voiced": true,
+    "voiced_probability": 0.6666
+  },
+  {
+    "frequency_hz": 114.786,
+    "midi": 45.737,
+    "onset_strength": 0.0337,
+    "rms": 0.01936,
+    "time_seconds": 4.09,
+    "voiced": true,
+    "voiced_probability": 0.6666
+  },
+  {
+    "frequency_hz": 109.62,
+    "midi": 44.94,
+    "onset_strength": 0.0803,
+    "rms": 0.01769,
+    "time_seconds": 4.1,
+    "voiced": true,
+    "voiced_probability": 0.8028
+  },
+  {
+    "frequency_hz": 108.999,
+    "midi": 44.842,
+    "onset_strength": 0.1351,
+    "rms": 0.01644,
+    "time_seconds": 4.11,
+    "voiced": true,
+    "voiced_probability": 0.8505
+  },
+  {
+    "frequency_hz": 109.287,
+    "midi": 44.887,
+    "onset_strength": 0.1262,
+    "rms": 0.01603,
+    "time_seconds": 4.12,
+    "voiced": true,
+    "voiced_probability": 0.8505
+  },
+  {
+    "frequency_hz": 110.053,
+    "midi": 45.008,
+    "onset_strength": 0.1103,
+    "rms": 0.0159,
+    "time_seconds": 4.13,
+    "voiced": true,
+    "voiced_probability": 0.7918
+  },
+  {
+    "frequency_hz": 113.705,
+    "midi": 45.574,
+    "onset_strength": 0.0968,
+    "rms": 0.0156,
+    "time_seconds": 4.14,
+    "voiced": true,
+    "voiced_probability": 0.7583
+  },
+  {
+    "frequency_hz": 117.001,
+    "midi": 46.068,
+    "onset_strength": 0.0961,
+    "rms": 0.01513,
+    "time_seconds": 4.15,
+    "voiced": true,
+    "voiced_probability": 0.7583
+  },
+  {
+    "frequency_hz": 122.662,
+    "midi": 46.886,
+    "onset_strength": 0.1027,
+    "rms": 0.01368,
+    "time_seconds": 4.16,
+    "voiced": true,
+    "voiced_probability": 0.7906
+  },
+  {
+    "frequency_hz": 124.186,
+    "midi": 47.1,
+    "onset_strength": 0.1047,
+    "rms": 0.01298,
+    "time_seconds": 4.17,
+    "voiced": true,
+    "voiced_probability": 0.8825
+  },
+  {
+    "frequency_hz": 125.867,
+    "midi": 47.333,
+    "onset_strength": 0.1096,
+    "rms": 0.01218,
+    "time_seconds": 4.18,
+    "voiced": true,
+    "voiced_probability": 0.9052
+  },
+  {
+    "frequency_hz": 126.236,
+    "midi": 47.383,
+    "onset_strength": 0.1444,
+    "rms": 0.01166,
+    "time_seconds": 4.19,
+    "voiced": true,
+    "voiced_probability": 0.9119
+  },
+  {
+    "frequency_hz": 123.796,
+    "midi": 47.045,
+    "onset_strength": 0.1569,
+    "rms": 0.01122,
+    "time_seconds": 4.2,
+    "voiced": true,
+    "voiced_probability": 0.9225
+  },
+  {
+    "frequency_hz": 124.334,
+    "midi": 47.121,
+    "onset_strength": 0.134,
+    "rms": 0.01047,
+    "time_seconds": 4.21,
+    "voiced": true,
+    "voiced_probability": 0.9225
+  },
+  {
+    "frequency_hz": 121.284,
+    "midi": 46.691,
+    "onset_strength": 0.1146,
+    "rms": 0.01057,
+    "time_seconds": 4.22,
+    "voiced": true,
+    "voiced_probability": 0.8034
+  },
+  {
+    "frequency_hz": 117.22,
+    "midi": 46.101,
+    "onset_strength": 0.0844,
+    "rms": 0.01094,
+    "time_seconds": 4.23,
+    "voiced": true,
+    "voiced_probability": 0.8017
+  },
+  {
+    "frequency_hz": 112.226,
+    "midi": 45.347,
+    "onset_strength": 0.0564,
+    "rms": 0.01092,
+    "time_seconds": 4.24,
+    "voiced": true,
+    "voiced_probability": 0.7052
+  },
+  {
+    "frequency_hz": 108.947,
+    "midi": 44.834,
+    "onset_strength": 0.049,
+    "rms": 0.01063,
+    "time_seconds": 4.25,
+    "voiced": true,
+    "voiced_probability": 0.7052
+  },
+  {
+    "frequency_hz": 107.045,
+    "midi": 44.529,
+    "onset_strength": 0.0986,
+    "rms": 0.01065,
+    "time_seconds": 4.26,
+    "voiced": true,
+    "voiced_probability": 0.7894
+  },
+  {
+    "frequency_hz": 107.764,
+    "midi": 44.644,
+    "onset_strength": 0.1438,
+    "rms": 0.01075,
+    "time_seconds": 4.27,
+    "voiced": true,
+    "voiced_probability": 0.8217
+  },
+  {
+    "frequency_hz": 105.684,
+    "midi": 44.307,
+    "onset_strength": 0.1393,
+    "rms": 0.01043,
+    "time_seconds": 4.28,
+    "voiced": true,
+    "voiced_probability": 0.8314
+  },
+  {
+    "frequency_hz": 108.857,
+    "midi": 44.819,
+    "onset_strength": 0.1111,
+    "rms": 0.00989,
+    "time_seconds": 4.29,
+    "voiced": true,
+    "voiced_probability": 0.8314
+  },
+  {
+    "frequency_hz": 110.381,
+    "midi": 45.06,
+    "onset_strength": 0.1072,
+    "rms": 0.00934,
+    "time_seconds": 4.3,
+    "voiced": true,
+    "voiced_probability": 0.7996
+  },
+  {
+    "frequency_hz": 114.045,
+    "midi": 45.625,
+    "onset_strength": 0.1113,
+    "rms": 0.00875,
+    "time_seconds": 4.31,
+    "voiced": true,
+    "voiced_probability": 0.7996
+  },
+  {
+    "frequency_hz": 117.325,
+    "midi": 46.116,
+    "onset_strength": 0.1061,
+    "rms": 0.00799,
+    "time_seconds": 4.32,
+    "voiced": true,
+    "voiced_probability": 0.7996
+  },
+  {
+    "frequency_hz": 119.942,
+    "midi": 46.498,
+    "onset_strength": 0.0864,
+    "rms": 0.00737,
+    "time_seconds": 4.33,
+    "voiced": true,
+    "voiced_probability": 0.8566
+  },
+  {
+    "frequency_hz": 121.687,
+    "midi": 46.748,
+    "onset_strength": 0.0664,
+    "rms": 0.00647,
+    "time_seconds": 4.34,
+    "voiced": true,
+    "voiced_probability": 0.8566
+  },
+  {
+    "frequency_hz": 122.968,
+    "midi": 46.929,
+    "onset_strength": 0.0729,
+    "rms": 0.00596,
+    "time_seconds": 4.35,
+    "voiced": true,
+    "voiced_probability": 0.8624
+  },
+  {
+    "frequency_hz": 123.103,
+    "midi": 46.948,
+    "onset_strength": 0.0678,
+    "rms": 0.00563,
+    "time_seconds": 4.36,
+    "voiced": true,
+    "voiced_probability": 0.8624
+  },
+  {
+    "frequency_hz": 123.084,
+    "midi": 46.946,
+    "onset_strength": 0.0572,
+    "rms": 0.00538,
+    "time_seconds": 4.37,
+    "voiced": true,
+    "voiced_probability": 0.8376
+  },
+  {
+    "frequency_hz": 123.164,
+    "midi": 46.957,
+    "onset_strength": 0.0477,
+    "rms": 0.00516,
+    "time_seconds": 4.38,
+    "voiced": true,
+    "voiced_probability": 0.8302
+  },
+  {
+    "frequency_hz": 122.85,
+    "midi": 46.913,
+    "onset_strength": 0.0502,
+    "rms": 0.00483,
+    "time_seconds": 4.39,
+    "voiced": true,
+    "voiced_probability": 0.7308
+  }
+]

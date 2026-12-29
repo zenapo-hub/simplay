@@ -1,0 +1,9 @@
+-r requirements.txt
+firebase-admin==7.1.0
+# These client versions support the protobuf 4 runtime required by the audio stack.
+google-cloud-firestore==2.21.0
+google-api-core==2.25.2
+googleapis-common-protos==1.70.0
+proto-plus==1.26.1
+protobuf>=4.25.3,<5
+grpcio-status==1.62.3

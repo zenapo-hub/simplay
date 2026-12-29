@@ -1,0 +1,15 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+coverage/
+# Local recordings, datasets, trained models, and evaluation output
+/data/

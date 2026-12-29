@@ -1,0 +1,22 @@
+FROM python:3.11-slim
+
+ENV PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    SIMPLAY_PRIVATE_RECORDINGS=1
+
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends ffmpeg libsndfile1 \
+    && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /app
+
+COPY requirements.txt requirements-cloud.txt ./
+# The Cloud Run transcriber uses CPU inference. Keep the model's pinned versions.
+RUN grep -E '^torch(audio)?==' requirements.txt > /tmp/torch-requirements.txt \
+    && pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cpu -r /tmp/torch-requirements.txt \
+    && pip install --no-cache-dir -r requirements-cloud.txt
+
+COPY app ./app
+
+EXPOSE 8000
+CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]

@@ -1,0 +1,56 @@
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - ./backend/app:/app/app
+      - ./data/evaluation-runs:/app/data/evaluation-runs
+      - ./data/local-tests/web:/app/data/local-tests/web
+      - ./data/benchmarks:/app/data/benchmarks
+    environment:
+      FRONTEND_ORIGIN: http://localhost:3000
+      ENABLE_HUMTRANS_REVIEW: ${ENABLE_HUMTRANS_REVIEW:-0}
+      HUMTRANS_DATA_ROOT: /app/data/benchmarks/humtrans/source
+      HUMTRANS_RESULT_ROOT: /app/data/benchmarks/humtrans/results
+      EVALUATION_DATA_ROOT: /app/data/evaluation-runs
+      HUM_SONG_TEMPORAL_EPOCH2_CHECKPOINT: ${HUM_SONG_TEMPORAL_EPOCH2_CHECKPOINT:-/app/data/benchmarks/humtrans/learned/checkpoints/fresh-repro-frozen-temporal-onset-v7-best-joint-min-pitch-accuracy-onset-f1.pt}
+      HUM_SONG_TEMPORAL_EPOCH2_CHECKPOINT_SHA256: ${HUM_SONG_TEMPORAL_EPOCH2_CHECKPOINT_SHA256:-}
+      GIT_COMMIT: ${GIT_COMMIT:-}
+      PYIN_SAMPLE_RATE: ${PYIN_SAMPLE_RATE:-22050}
+      PYIN_FRAME_LENGTH: ${PYIN_FRAME_LENGTH:-2048}
+      PYIN_HOP_LENGTH: ${PYIN_HOP_LENGTH:-256}
+      PYIN_FMIN_HZ: ${PYIN_FMIN_HZ:-65.4}
+      PYIN_FMAX_HZ: ${PYIN_FMAX_HZ:-1046.5}
+      PYIN_VOICED_PROBABILITY: ${PYIN_VOICED_PROBABILITY:-0.60}
+      PYIN_MEDIAN_FILTER_FRAMES: ${PYIN_MEDIAN_FILTER_FRAMES:-5}
+      PYIN_PITCH_TOLERANCE: ${PYIN_PITCH_TOLERANCE:-0.6}
+      PYIN_STABLE_PITCH_SECONDS: ${PYIN_STABLE_PITCH_SECONDS:-0.08}
+      PYIN_MAX_UNVOICED_GAP_SECONDS: ${PYIN_MAX_UNVOICED_GAP_SECONDS:-0.06}
+      PYIN_MIN_NOTE_SECONDS: ${PYIN_MIN_NOTE_SECONDS:-0.165}
+      PYIN_MERGE_GAP_SECONDS: ${PYIN_MERGE_GAP_SECONDS:-0.12}
+      PYIN_REPEATED_ONSET_THRESHOLD: ${PYIN_REPEATED_ONSET_THRESHOLD:-0.35}
+      PYIN_REPEATED_MIN_INTERVAL_SECONDS: ${PYIN_REPEATED_MIN_INTERVAL_SECONDS:-0.18}
+      PYIN_REPEATED_RMS_DIP_RATIO: ${PYIN_REPEATED_RMS_DIP_RATIO:-0.75}
+      PYIN_REPEATED_ENERGY_LOOKBACK_SECONDS: ${PYIN_REPEATED_ENERGY_LOOKBACK_SECONDS:-0.08}
+      EVAL_WEIGHT_INTERVAL: ${EVAL_WEIGHT_INTERVAL:-0.30}
+      EVAL_WEIGHT_NORMALIZED_PITCH: ${EVAL_WEIGHT_NORMALIZED_PITCH:-0.25}
+      EVAL_WEIGHT_SEQUENCE: ${EVAL_WEIGHT_SEQUENCE:-0.20}
+      EVAL_WEIGHT_SEGMENTATION: ${EVAL_WEIGHT_SEGMENTATION:-0.15}
+      EVAL_WEIGHT_DURATION: ${EVAL_WEIGHT_DURATION:-0.10}
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./frontend:/app
+      - frontend-node-modules:/app/node_modules
+    environment:
+      NEXT_PUBLIC_API_URL: http://localhost:8000
+      INTERNAL_API_URL: http://backend:8000
+    depends_on:
+      - backend
+
+volumes:
+  frontend-node-modules:
